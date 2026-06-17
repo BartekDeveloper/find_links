@@ -7,3 +7,6 @@ requires-python = ">=3.14"
 dependencies = [
     "playwright>=1.60.0",
 ]
+
+[project.scripts]
+find_links = "find_links:cli"

@@ -54,7 +54,9 @@ async def main():
             await browser.close()
 
 
-if __name__ == "__main__":
-    import sys
-
+def cli():
     asyncio.run(main())
+
+
+if __name__ == "__main__":
+    cli()
